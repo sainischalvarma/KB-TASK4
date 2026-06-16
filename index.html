@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Job Application</h2>
+        <p>Please fill out the form below to apply.</p>
+        
+        <form id="jobForm">
+            <!-- Name Field -->
+            <div class="input-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Enter your name">
+                <span class="error-msg" id="nameError"></span>
+            </div>
+
+            <!-- Email Field -->
+            <div class="input-group">
+                <label for="email">Email Address</label>
+                <input type="text" id="email" placeholder="email@example.com">
+                <span class="error-msg" id="emailError"></span>
+            </div>
+
+            <!-- Phone Field -->
+            <div class="input-group">
+                <label for="phone">Phone Number</label>
+                <input type="text" id="phone" placeholder="1234567890">
+                <span class="error-msg" id="phoneError"></span>
+            </div>
+
+            <!-- Message Field -->
+            <div class="input-group">
+                <label for="message">Cover Letter / Message</label>
+                <textarea id="message" rows="4" placeholder="Tell us why you are a good fit..."></textarea>
+                <span class="error-msg" id="messageError"></span>
+            </div>
+
+            <button type="submit">Submit Application</button>
+        </form>
+        <div id="successMessage" class="success-msg">Form submitted successfully!</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
